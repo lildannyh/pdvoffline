@@ -1,0 +1,6 @@
+{
+  "name": "PDV Paper Point",
+  "description": "Sistema completo de Ponto de Venda (PDV) offline com controle de estoque, abertura/fechamento de caixa, operador de caixa, vendas e relatórios detalhados.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
